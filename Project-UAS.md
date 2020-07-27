@@ -1,3 +1,4 @@
+Hallo Saya Teza , ini adalah langkah dari membuat aplikasi menggunakan angular dan CodeIgniter. Adapaun yang dibutuhkan adalah Node Js, Angular CLI, Material for desgn , dan xampp
 Membuat Aplikasi dengan menggunakan angulan dan CI 
 Bagian satu membuat front end (angular)
 1. pertama seperti biasa membuat file project didalam cmd, setelah itu membuat component login dan Admin. lakukan langkahya dengan menggunakan perintah ng g c login dan ng g c admni seperti dibawah didalam cmd.Maka akan tercipta dua file yang ada didalam projek
