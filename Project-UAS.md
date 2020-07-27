@@ -3,6 +3,7 @@ Bagian satu membuat front end (angular)
 1. pertama seperti biasa membuat file project didalam cmd, setelah itu membuat component login dan Admin. lakukan langkahya dengan menggunakan perintah ng g c login dan ng g c admni seperti dibawah didalam cmd.Maka akan tercipta dua file yang ada didalam projek
 
 ![1](https://user-images.githubusercontent.com/62320683/88565606-0bffb780-d05f-11ea-8257-fbb4042e64e6.PNG)
+
 2. Kemudian instal material design nya dengan perintah ng add @angular/material, setelat instal lalu kita membuat folder material yang berisikan material.ts, beberapa komponen material angular.
 ![material](https://user-images.githubusercontent.com/62320683/88566173-d60f0300-d05f-11ea-8b35-71955b76a5ae.PNG)
 3. Kemudian buka app.module.ts dan tambahkan module material desain yang sudah kita buat.
