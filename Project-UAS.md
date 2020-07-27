@@ -52,7 +52,7 @@ Bagian dua Membuat bagian back end (CI)
 ![tambahdatahtml](https://user-images.githubusercontent.com/62320683/88572303-23dc3900-d069-11ea-9101-6a220abe86d1.PNG)
 - untuk edit data sesuaiakan pada kode dibawah
 ![editadmin](https://user-images.githubusercontent.com/62320683/88571992-a7e1f100-d068-11ea-8006-e8a8eb6bb976.PNG)
-untuk konirmasi hapus , kita harus melakukan perintah ng g c dialog-konfirmasi. buka file yang sudah dibuat dan update kode seperti dibawah ini
+- untuk konirmasi hapus , kita harus melakukan perintah ng g c dialog-konfirmasi. buka file yang sudah dibuat dan update kode seperti dibawah ini
 ![konfirmasihapus](https://user-images.githubusercontent.com/62320683/88571996-a9131e00-d068-11ea-84f2-9bbdf1d8f173.PNG)
 22. setelah itu kembali update dibagian html dari admin agar fungsi bisa digunakan dan diakses 
 ![adminhtml](https://user-images.githubusercontent.com/62320683/88572204-fabba880-d068-11ea-823e-478ec5f5e4bd.PNG)
